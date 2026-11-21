@@ -18,4 +18,6 @@
 
 打开「设置 → 软件更新」。默认会自动检查并下载新版，你也可以关掉自动检查，自己点击「检查更新」。下载完成后，保存手上的工作，点击「关闭工作台并安装」。便携版更新后仍可从原来的快捷方式或命令行启动。Setup 和 DEB 交给系统安装器处理。Linux 缺少图形安装器时，设置会显示已下载的 DEB 路径，可在终端用 `sudo apt install /完整路径/文件.deb` 安装。
 
+Windows 第一次查更新若遇到证书错误，可在 PowerShell 运行 `curl.exe -I https://api.github.com/repos/fenghansen/WebCompare/releases/latest`，让系统验证官方站点的证书链。返回 HTTP 200 后，重开工作台再点「检查更新」。
+
 用 Python 运行时，可以在设置里查版本。需要升级时，在当前虚拟环境里用 `python -m pip install --upgrade ./webcompare-版本-py3-none-any.whl` 安装从 Releases 下载的新 wheel，换成实际文件名，然后重启服务。

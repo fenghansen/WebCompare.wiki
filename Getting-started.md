@@ -18,4 +18,6 @@ On an Ubuntu 24.04 x86_64 desktop with GTK3 and WebKitGTK 4.1, unpack the portab
 
 Open **Settings → Software updates**. The desktop app checks for updates and downloads them automatically. Turn this off for manual checks. When an update is ready, save your work and choose **Close and install**. Portable installs keep the original shortcut and CLI entry point. Setup and DEB use the system installer. On Linux without a graphical installer, Settings shows the downloaded DEB path. Install it with `sudo apt install /full/path/to/file.deb`.
 
+If a first update check on Windows encounters a certificate error, run `curl.exe -I https://api.github.com/repos/fenghansen/WebCompare/releases/latest` in PowerShell. This asks Windows to verify the official site’s certificate chain. After an HTTP 200 response, reopen the workbench and check again.
+
 If you run WebCompare with Python, Settings can check the version. To upgrade, download the new wheel from Releases, run `python -m pip install --upgrade ./webcompare-VERSION-py3-none-any.whl` with its actual filename inside your virtual environment, and restart the service.
