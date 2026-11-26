@@ -6,7 +6,19 @@ Select the six files from `examples/calibration` and open a 2×3 comparison. Zoo
 
 ![RGB difference from the first tile](https://raw.githubusercontent.com/fenghansen/WebCompare/main/examples/screenshots/difference.webp)
 
-Save the current view as a PNG for a report, or use GIF to show a change. Frame-by-frame video comparison remains experimental and awaits hands-on acceptance by the author.
+Save the current view as a PNG for a report, or use GIF to show a change.
+
+## Compare four videos
+
+In the Personal workbench, switch to **Video mode**, open `examples/video`, and select the four MP4 files in filename order. Open a **2 × 2** comparison. The sample places a subject from VideoMatte240K in a simple room with a window and floor. The four tiles show the composited `RGB` clip, the alpha matte `α`, `RGB × α`, and `RGB × (1 − α)`. Each clip has 15 frames and runs for one second. [Source and processing details](https://github.com/fenghansen/WebCompare/blob/main/examples/video/README.md)
+
+Press **Play** to view all four clips in sync. Pause to enter a frame number, step through frames or use the progress slider. Double-click a tile to step through that clip independently. Zoom, pixel inspection and difference views work on the current frame.
+
+![The Personal video workbench showing four matting clips](https://raw.githubusercontent.com/fenghansen/WebCompare/main/examples/screenshots/video.png)
+
+Personal uses available resources for images and video, including source-resolution media. Use a browser with WebCodecs over HTTPS or a loopback address. On a local NVIDIA system, the **Decoder** menu can enable NVDEC. Clips that fail to decode there fall back to the browser.
+
+Choose **Frame controls → Linked** to step all tiles while retaining their offsets. **Reset frame alignment** clears the offsets and returns to frame 1. When playing zoomed out, the workbench can use previews and restore full-resolution frames on pause.
 
 ## Prepare a comparison from a script
 
